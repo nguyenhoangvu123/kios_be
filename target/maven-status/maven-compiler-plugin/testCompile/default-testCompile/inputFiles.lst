@@ -1,0 +1,16 @@
+/Users/vunguyen/Documents/PROJECT/backend/src/test/java/com/cona/pos/OrderFlowIntegrationTest.java
+/Users/vunguyen/Documents/PROJECT/backend/src/test/java/com/cona/pos/controller/AuthControllerTest.java
+/Users/vunguyen/Documents/PROJECT/backend/src/test/java/com/cona/pos/controller/CategoryControllerTest.java
+/Users/vunguyen/Documents/PROJECT/backend/src/test/java/com/cona/pos/controller/OrderControllerTest.java
+/Users/vunguyen/Documents/PROJECT/backend/src/test/java/com/cona/pos/controller/ProductControllerTest.java
+/Users/vunguyen/Documents/PROJECT/backend/src/test/java/com/cona/pos/controller/ReportControllerTest.java
+/Users/vunguyen/Documents/PROJECT/backend/src/test/java/com/cona/pos/controller/SettingsControllerTest.java
+/Users/vunguyen/Documents/PROJECT/backend/src/test/java/com/cona/pos/controller/TableControllerTest.java
+/Users/vunguyen/Documents/PROJECT/backend/src/test/java/com/cona/pos/service/impl/AuthServiceImplTest.java
+/Users/vunguyen/Documents/PROJECT/backend/src/test/java/com/cona/pos/service/impl/CategoryServiceImplTest.java
+/Users/vunguyen/Documents/PROJECT/backend/src/test/java/com/cona/pos/service/impl/OrderPricingServiceImplTest.java
+/Users/vunguyen/Documents/PROJECT/backend/src/test/java/com/cona/pos/service/impl/OrderServiceImplTest.java
+/Users/vunguyen/Documents/PROJECT/backend/src/test/java/com/cona/pos/service/impl/ProductServiceImplTest.java
+/Users/vunguyen/Documents/PROJECT/backend/src/test/java/com/cona/pos/service/impl/ReportServiceImplTest.java
+/Users/vunguyen/Documents/PROJECT/backend/src/test/java/com/cona/pos/service/impl/SettingsServiceImplTest.java
+/Users/vunguyen/Documents/PROJECT/backend/src/test/java/com/cona/pos/service/impl/TableServiceImplTest.java

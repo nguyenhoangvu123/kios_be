@@ -1,0 +1,48 @@
+# TODO: local only — trước khi deploy BẮT BUỘC chạy sau HTTPS/TLS (reverse proxy
+# như Nginx/Caddy hoặc server.ssl.* ở đây) để mã hoá toàn bộ request/response khi
+# truyền đi, bao gồm cả password ở POST /auth/login — đây mới là lớp bảo vệ thật
+# sự, không phải hash password phía client (client-side hash chỉ biến hash thành
+# "mật khẩu" mới, không chống được nghe lén nếu thiếu TLS).
+server:
+  port: ${SERVER_PORT:8080}
+
+spring:
+  application:
+    name: pos-backend
+
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:pos_db}
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD:postgres}
+
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        format_sql: true
+        jdbc:
+          time_zone: UTC
+
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+app:
+  cors:
+    allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:5173,http://localhost:5174,http://localhost:5175}
+  timezone: ${APP_TIMEZONE:Asia/Ho_Chi_Minh}
+  order:
+    total-tolerance: ${ORDER_TOTAL_TOLERANCE:1}
+
+jwt:
+  # TODO: local only — trước khi deploy phải đổi lại thành ${JWT_SECRET} (biến môi trường, không default)
+  secret: ${JWT_SECRET:3fj6Go9YvHrwgh8fJNRkL1TvcLtE0zuFnjRsUh0/wHo1JegRY3t5n2lL0l/i/O2o}
+  expiration-hours: ${JWT_EXPIRATION_HOURS:8}
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+  api-docs:
+    path: /v3/api-docs
